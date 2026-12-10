@@ -1,5 +1,5 @@
-__turbopack_load_page_chunks__("/", [
+__turbopack_load_page_chunks__("/diaries", [
   "static/chunks/11vgx433lf-xk.css",
-  "static/chunks/3_s0ub2_72g9-.js",
+  "static/chunks/3b8tywh04uz-_.js",
   "static/chunks/turbopack-077hmtqrhcoji.js"
 ])
