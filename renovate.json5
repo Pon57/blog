@@ -5,9 +5,6 @@
     prHourlyLimit: 0,
     prConcurrentLimit: 5,
     rebaseWhen: "behind-base-branch",
-    dependencyDashboard: {
-        enabled: true,
-    },
     minimumReleaseAge: "14 days",
     vulnerabilityAlerts: {
         enabled: true,
@@ -32,5 +29,4 @@
         schedule: ["* 0-3 * * *"],
         automerge: true,
     },
-    internalChecksFilter: "strict",
 }
