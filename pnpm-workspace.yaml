@@ -4,3 +4,6 @@ minimumReleaseAge: 20160
 allowBuilds:
   esbuild: true
   sharp: true
+minimumReleaseAgeExclude:
+  # Renovate security update: ws@8.23.4
+  - ws@8.23.4
